@@ -1,0 +1,89 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #6352ec;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;  
+}
+
+
+
+.login-container {
+    display: flex;
+    height: 70vh;
+
+
+}
+
+.welcome-login {
+    background-image: url("./login.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 70rem;
+    padding: 8rem 5rem 5rem ;
+}
+
+.welcome-letter h2{
+    color: white;
+    font-weight: bold;
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+.welcome-letter p{
+    color: white;
+    font-size: 1.15rem;
+    font-weight: 500;
+
+}
+
+.login-user {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 40rem;
+}
+
+.login-user h2{
+    display: flex;
+    justify-content: center;
+    color: #6352ec;
+    height: 17vh;
+    margin-bottom:  0.2rem;
+    align-items: end;
+
+}
+
+.login-user form {
+    display: flex;
+    flex-direction: column;
+    height: 30vh;
+    justify-content: center;
+    
+}
+
+.login-user form input{
+    margin-left: 6rem;
+    margin-right: 6rem;
+}
+
+.login-user form label{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.login-user form button{
+    margin-top: 2rem;
+    margin-left: 15rem;
+    margin-right: 15rem;
+    border-radius: 2rem;
+    background-color: #6352ec;
+}
